@@ -69,8 +69,17 @@ jobs:
             2. Explora el código relevante para entender el problema.
             3. Elige de 0 a 3 labels, con el nombre exacto de `.triage/labels.json`.
                Solo los que apliquen claramente.
-            4. Escribe `diagnosis` en español, en markdown y conciso. Servirá de base
-               para implementar la solución después. Usa estas secciones:
+            4. Escribe `diagnosis` en español y conciso. Servirá de base para implementar
+               la solución después. Se publica tal cual como comentario del issue, así que
+               debe ser GitHub Flavored Markdown (GFM) válido:
+               - Saltos de línea reales, con una línea en blanco antes y después de
+                 encabezados, listas, tablas y bloques de código.
+               - Código en bloques con triple backtick y lenguaje; rutas e
+                 identificadores entre backticks.
+               - Criterios de aceptación como task list (`- [ ]`).
+               - Sin HTML, y sin envolver todo el diagnóstico en un bloque de código.
+
+               Usa estas secciones:
 
                ### Resumen
                ### Causa probable
